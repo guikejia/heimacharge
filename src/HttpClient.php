@@ -94,7 +94,7 @@ class HttpClient
                 'client_id' => $this->config->getClientId(),
                 'data' => $data,
                 'nonce' => $nonce,
-                'timestamp' => $timestamp,
+                'timestamp' => (int) $timestamp,
                 'signature' => $signature,
             ];
             $_options['json'] = $body;
